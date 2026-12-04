@@ -2,10 +2,10 @@
   "meta": {
     "schemaVersion": 1,
     "title": "Русскоязычные IT-каналы на Boosty",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
     "channelCount": 439,
     "generatedBy": "Еженедельное автоматическое обновление",
-    "generatedAt": "2026-12-04"
+    "generatedAt": "2026-12-05"
   },
   "channels": [
     {
@@ -40,7 +40,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 77,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -84,7 +84,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 687,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -132,9 +132,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 140,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 139,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
     },
     {
@@ -169,7 +169,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 11,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -216,7 +216,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 62,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -249,7 +249,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 57,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -291,7 +291,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -333,9 +333,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 58,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 59,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -372,7 +372,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 101,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -404,7 +404,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 9,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -436,7 +436,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -471,7 +471,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 310,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -518,7 +518,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 25,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -561,7 +561,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 119,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-21"
@@ -594,7 +594,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 146,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -626,7 +626,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 91,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -643,10 +643,10 @@
       "focus": "Frontend / Web / UI·UX",
       "reason": "Профильный русскоязычный канал: Frontend / Web / UI·UX.",
       "summary": "Дизайнер, фрилансер, немножко блогер.",
-      "subscribers": 2738,
-      "postsCount": 238,
-      "lastPostAt": "2026-12-01T12:33:52.000Z",
-      "lastPostTitle": "Делаем 404 ошибку для туристического агентства",
+      "subscribers": 2739,
+      "postsCount": 239,
+      "lastPostAt": "2026-12-04T16:24:25.000Z",
+      "lastPostTitle": "Человек-паук играет в теннис колобком",
       "minPriceRub": 200,
       "maxPriceRub": 3000,
       "minPromoPriceRub": null,
@@ -673,10 +673,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 2745,
-      "growthSinceSnapshot": -7,
-      "lastObservedGrowthDate": "2026-11-20"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 2738,
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "alkoleft",
@@ -717,7 +717,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 12,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -752,7 +752,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -794,7 +794,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -833,7 +833,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 24,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -866,7 +866,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 17,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-30"
@@ -883,7 +883,7 @@
       "focus": "ИИ/LLM",
       "reason": "Профильный русскоязычный канал: ИИ/LLM.",
       "summary": "Привет! Я создаю короткометражные фильмы с помощью нейросетей и исследую, каким может быть кино будущего. На этой странице я делюсь процессом создания своих AI-фильмов. Здесь вы найдете: • разборы сцен из моих фильмов • промпты для генерации видео • рабочие процессы создания AI-кадров • эксперименты с визуальными стилями • работа со звуком в AI кино • работа со сценариями в AI кино • закулисье моих проектов Если вам…",
-      "subscribers": 273,
+      "subscribers": 275,
       "postsCount": 51,
       "lastPostAt": "2026-11-24T13:51:22.000Z",
       "lastPostTitle": "Еще немного вкусностей из 3 серии \"Волшебника\".",
@@ -903,10 +903,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 239,
-      "growthSinceSnapshot": 34,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 273,
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "sandark",
@@ -947,7 +947,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 13,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -995,7 +995,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 198,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -1049,7 +1049,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 580,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -1092,7 +1092,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1139,7 +1139,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 72,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-07"
@@ -1191,7 +1191,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1036,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
@@ -1234,7 +1234,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 94,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1268,7 +1268,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1311,7 +1311,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 479,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -1328,7 +1328,7 @@
       "focus": "Программирование",
       "reason": "Профильный русскоязычный канал: Программирование.",
       "summary": "Рассказывая всякое про IT",
-      "subscribers": 661,
+      "subscribers": 662,
       "postsCount": 155,
       "lastPostAt": "2026-11-20T08:33:04.000Z",
       "lastPostTitle": "Подготовка",
@@ -1353,10 +1353,10 @@
           "promoPriceRub": 680
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 658,
-      "growthSinceSnapshot": 3,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 661,
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "arhaika",
@@ -1405,7 +1405,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 43,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-02"
@@ -1447,7 +1447,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-04"
@@ -1484,9 +1484,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 305,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 306,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -1501,7 +1501,7 @@
       "focus": "Python",
       "reason": "Профильный русскоязычный канал: Python.",
       "summary": "Привет! Меня зовут Богдан Соловьёв и я профессиональный программист на Python! На своём Бусти я выкладываю эксклюзивные гайды только для подписчиков! Список всех гайдов на одной странице Условия использования",
-      "subscribers": 7936,
+      "subscribers": 7938,
       "postsCount": 186,
       "lastPostAt": "2026-12-03T18:26:19.000Z",
       "lastPostTitle": "Что снимаю дальше",
@@ -1526,10 +1526,10 @@
           "promoPriceRub": 280
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 7909,
-      "growthSinceSnapshot": 27,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 7936,
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "dead_wall",
@@ -1560,7 +1560,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 200,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -1603,7 +1603,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 15,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1641,7 +1641,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1683,7 +1683,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1725,7 +1725,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1767,7 +1767,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 19,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1800,7 +1800,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1817,7 +1817,7 @@
       "focus": "ИИ/LLM",
       "reason": "Профильный русскоязычный канал: ИИ/LLM.",
       "summary": "Проект «Вышка» — онлайн-лекторий для дизайнеров и креаторов, которые хотят расти быстрее, глубже понимать индустрию и прокачивать навыки на практике. Мы собираем актуальные знания и опыт специалистов из продуктового, UX/UI и графического дизайна, а также активно исследуем возможности нейросетей в креативной работе.",
-      "subscribers": 665,
+      "subscribers": 723,
       "postsCount": 108,
       "lastPostAt": "2026-12-04T13:00:31.000Z",
       "lastPostTitle": "Создаем портфолио с нуля с AI: дизайн, верстка и запуск",
@@ -1837,10 +1837,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 605,
-      "growthSinceSnapshot": 60,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 665,
+      "growthSinceSnapshot": 58,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "poordev",
@@ -1874,7 +1874,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 10,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -1917,9 +1917,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 3,
-      "growthSinceSnapshot": 2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 5,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -1964,7 +1964,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 31,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2013,7 +2013,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 147,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -2031,7 +2031,7 @@
       "focus": "ИИ/LLM; DevOps / Kubernetes / Docker; Linux / сети / администрирование",
       "reason": "Профильный русскоязычный канал: ИИ/LLM; DevOps / Kubernetes / Docker; Linux / сети / администрирование.",
       "summary": "Тг должен быть привязан к бусти акку МАТЕРИАЛЫ И ШПАРГАЛКИ ТЕХНИЧЕСКИЕ СТРИМЫ Главный Boosty-эксклюзив: записи, которые не превращались в отдельные ролики на YouTube Linux и SadServers Kubernetes и сети Карьера, вакансии и etc КИНОСТРИМЫ Технической пользы может быть примерно ноль, культурной - как повезёт MEETOPS Контент для уровня «смешарик»: созвоны, разборы болей и кейсов участников.",
-      "subscribers": 1621,
+      "subscribers": 1624,
       "postsCount": 92,
       "lastPostAt": "2026-11-29T14:59:34.000Z",
       "lastPostTitle": "Как научиться чему угодно с помощью ИИ + плагин для голоса",
@@ -2066,10 +2066,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1608,
-      "growthSinceSnapshot": 13,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1621,
+      "growthSinceSnapshot": 3,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "kidys-it",
@@ -2114,7 +2114,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2152,7 +2152,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 19,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2194,9 +2194,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 213,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 214,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -2226,7 +2226,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 23,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2259,7 +2259,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2291,7 +2291,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 36,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2339,7 +2339,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 43,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -2371,7 +2371,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 22,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2409,7 +2409,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 19,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -2426,8 +2426,8 @@
       "focus": "ИИ/LLM; Stable Diffusion / генеративная графика",
       "reason": "Профильный русскоязычный канал: ИИ/LLM; Stable Diffusion / генеративная графика.",
       "summary": "👉 СТАРТ ДЛЯ НОВИЧКОВ ТУТ 🌙 NEO NYX 1.0 - АВТОРСКИЙ ФОРК Forge и Forge NEO -------------------------------------------------------------- ⚡ ПРОДВИНУТЫЕ УРОКИ ПО ПОДПИСКЕ -------------------------------------------------------------- ⭐ FORGE - КУРС МОЛОДОГО БОЙЦА КРАТКОЕ СОДЕРЖАНИЕ И ВЫШЕДШИЕ УРОКИ -------------------------------------------------------------- 🔥 СБОРКИ FORGE / NEO / COMFY…",
-      "subscribers": 1088,
-      "postsCount": 177,
+      "subscribers": 1089,
+      "postsCount": 178,
       "lastPostAt": "2026-11-23T22:37:54.000Z",
       "lastPostTitle": "NEO NYX 1.0",
       "minPriceRub": 50,
@@ -2461,10 +2461,10 @@
           "promoPriceRub": 560
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1084,
-      "growthSinceSnapshot": 4,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1088,
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "dmitry.trvlforever",
@@ -2494,7 +2494,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -2538,7 +2538,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2570,7 +2570,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 28,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2609,7 +2609,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2651,9 +2651,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 3,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 2,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -2703,9 +2703,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 2,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -2740,7 +2740,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2788,7 +2788,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 313,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2820,7 +2820,7 @@
           "promoPriceRub": 300
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -2863,7 +2863,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -2895,7 +2895,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 58,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-30"
@@ -2940,7 +2940,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 585,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -2958,7 +2958,7 @@
       "focus": "ИИ/LLM; Stable Diffusion / генеративная графика; 3D / Blender / CAD",
       "reason": "Профильный русскоязычный канал: ИИ/LLM; Stable Diffusion / генеративная графика; 3D / Blender / CAD.",
       "summary": "Всем привет, я Разумов Игорь, я изучаю подробно те рабочие процессы на Comfyui, которые максимально ускоряют мою работу фрилансера с качественными результатами, уже скопилось больше сотни различных крутых и нужных рабочих процессов. Делаю подробные гайды, чтобы полностью разобраться в теме и потом публикую эти гайды на своем Boosty.",
-      "subscribers": 690,
+      "subscribers": 691,
       "postsCount": 231,
       "lastPostAt": "2026-12-03T15:03:15.000Z",
       "lastPostTitle": "Используем Blender для создания видео референса для Minimax H3",
@@ -2983,10 +2983,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 674,
-      "growthSinceSnapshot": 16,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 690,
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "j_calavera",
@@ -3001,7 +3001,7 @@
       "focus": "System Design / архитектура; QA / автоматизация тестирования",
       "reason": "Профильный русскоязычный канал: System Design / архитектура; QA / автоматизация тестирования.",
       "summary": "Кто ты такой? Я изучаю видеоигры (иногда помогаю их делать), провожу авторские исследования на стыке культурологии и гейм-дизайна, стараюсь находить необычные, но полезные книги и научные статьи, чтобы потом все это замешать и рассказать вам.",
-      "subscribers": 283,
+      "subscribers": 284,
       "postsCount": 296,
       "lastPostAt": "2026-12-03T12:10:42.000Z",
       "lastPostTitle": "Дайджест 03.12.2026",
@@ -3046,10 +3046,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 283,
-      "growthSinceSnapshot": 0,
-      "lastObservedGrowthDate": "2026-11-28"
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "stravnik",
@@ -3084,7 +3084,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 215,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -3128,7 +3128,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 15,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3161,9 +3161,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 7,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 6,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
     },
     {
@@ -3195,7 +3195,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3234,7 +3234,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 334,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -3267,7 +3267,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 198,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -3314,7 +3314,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 530,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3371,7 +3371,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 37,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-21"
@@ -3411,9 +3411,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 241,
-      "growthSinceSnapshot": 2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 243,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -3443,7 +3443,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3487,7 +3487,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -3524,7 +3524,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3542,7 +3542,7 @@
       "focus": "Python; Java / Kotlin / Spring; JavaScript / TypeScript",
       "reason": "Профильный русскоязычный канал: Python; Java / Kotlin / Spring; JavaScript / TypeScript.",
       "summary": "Карта клуба: + АйТишники с разными стэками: фронт (UI, Web, iOs, Android), бэк (Go, Java,.Python, PHP, Net, C/C++, Rust, Typescript), DevOps (DevSecOps, SRE) + Зарабатываем до $15000 в месяц и выше на одной удаленке.",
-      "subscribers": 3661,
+      "subscribers": 3664,
       "postsCount": 357,
       "lastPostAt": "2026-11-28T17:34:48.000Z",
       "lastPostTitle": "Созвон клуба: проанализировали 174 входящих LinkedIn предложения на AI Engineer за $7k-15k в месяц",
@@ -3572,10 +3572,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 3575,
-      "growthSinceSnapshot": 86,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 3661,
+      "growthSinceSnapshot": 3,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "booksclub",
@@ -3611,9 +3611,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 20,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 21,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -3658,9 +3658,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 15,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 16,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -3700,7 +3700,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 15,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -3738,7 +3738,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3771,7 +3771,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 135,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3823,7 +3823,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3866,7 +3866,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3883,7 +3883,7 @@
       "focus": "IT-менеджмент / карьера",
       "reason": "Профильный русскоязычный канал: IT-менеджмент / карьера.",
       "summary": "Это мой основной ресурс с материалами прикладного и юмористического характера, а именно: ИСПОЛЬЗУЙТЕ ТЕГИ И БАНДЛЫ СЛЕВА ДЛЯ НАВИГАЦИИ, видосов на 200+ часов, вы потеряетесь иначе. А я Ваня. Учился на инженера, работал тимлидом, делал стартапы и горел на много миллионов, продюсил бизнесовые блоги, веду свой про рынок труда.",
-      "subscribers": 7853,
+      "subscribers": 7848,
       "postsCount": 123,
       "lastPostAt": "2026-11-26T17:54:24.000Z",
       "lastPostTitle": "Тянем деньги с ютуба - реклама и продуктовая линейка",
@@ -3908,9 +3908,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 7852,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 7853,
+      "growthSinceSnapshot": -5,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -3951,7 +3951,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -3991,7 +3991,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 29,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -4024,7 +4024,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4086,7 +4086,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 174,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -4119,7 +4119,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -4163,7 +4163,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4200,9 +4200,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 734,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 733,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
     },
     {
@@ -4234,7 +4234,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4282,7 +4282,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 18,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -4329,9 +4329,9 @@
           "promoPriceRub": 743
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 402,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 401,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
     },
     {
@@ -4361,9 +4361,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 444,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 445,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -4405,7 +4405,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 38,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -4457,7 +4457,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 34,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4490,7 +4490,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 29,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-04"
@@ -4533,7 +4533,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4578,9 +4578,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 197,
-      "growthSinceSnapshot": 8,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 205,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -4620,7 +4620,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 11,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4677,7 +4677,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1368,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -4720,7 +4720,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 246,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-30"
@@ -4752,7 +4752,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4802,7 +4802,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 117,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -4844,9 +4844,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 222,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 221,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
     },
     {
@@ -4877,7 +4877,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -4931,9 +4931,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1653,
-      "growthSinceSnapshot": 5,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1658,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -4963,7 +4963,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -4997,7 +4997,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5029,7 +5029,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5089,7 +5089,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5127,7 +5127,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 10,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5160,7 +5160,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5199,7 +5199,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 24,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -5237,7 +5237,7 @@
           "promoPriceRub": 2243
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 52,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -5275,9 +5275,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 286,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 285,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
     },
     {
@@ -5313,7 +5313,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5331,10 +5331,10 @@
       "focus": "Кибербезопасность / OSINT; System Design / архитектура",
       "reason": "Профильный русскоязычный канал: Кибербезопасность / OSINT; System Design / архитектура.",
       "summary": "Здесь вы найдёте контент от: - Программист с более 30 лет стажа.",
-      "subscribers": 1091,
+      "subscribers": 1090,
       "postsCount": 516,
-      "lastPostAt": "2026-12-02T21:17:00.000Z",
-      "lastPostTitle": "Системный дизайн - Реализуй мне Кэш",
+      "lastPostAt": "2026-12-04T17:37:44.000Z",
+      "lastPostTitle": "Постучись в мою дверь 2.0",
       "minPriceRub": 100,
       "maxPriceRub": 800,
       "minPromoPriceRub": null,
@@ -5361,9 +5361,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1085,
-      "growthSinceSnapshot": 6,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1091,
+      "growthSinceSnapshot": -1,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -5409,7 +5409,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -5451,9 +5451,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 2736,
-      "growthSinceSnapshot": -5,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 2731,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -5484,7 +5484,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5537,7 +5537,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 37,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5584,7 +5584,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 51,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5617,7 +5617,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -5651,7 +5651,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5690,7 +5690,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 53,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5738,7 +5738,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 21,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -5771,7 +5771,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5804,7 +5804,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -5867,7 +5867,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 41,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-04"
@@ -5886,7 +5886,7 @@
       "focus": "ИИ/LLM; C# / .NET; Linux / сети / администрирование",
       "reason": "Профильный русскоязычный канал: ИИ/LLM; C# / .NET; Linux / сети / администрирование.",
       "summary": "Авторский курс про работу с современными ИИ: Claude Code, ChatGPT, Codex, GPT Images 2.5, промпт-инжиниринг и развертывание ИИ-агентов на сервере. Веду я, автор телеграм-канала \" сбежавшая нейросеть \" (23 000 подписчиков) — бывший главный редактор, сейчас внедряю ИИ в крупные СМИ. Новичкам лучше начать со «Вката» — там пошаговый маршрут.",
-      "subscribers": 1334,
+      "subscribers": 1336,
       "postsCount": 43,
       "lastPostAt": "2026-11-27T23:52:43.000Z",
       "lastPostTitle": "Руководство по переходу на Gemini и Antigravity, а также советы, как инженеры Google выжимают максимум из новых моделей",
@@ -5906,10 +5906,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1246,
-      "growthSinceSnapshot": 88,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1334,
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "snachala_krest",
@@ -5944,9 +5944,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 69,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 70,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -5992,7 +5992,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 15,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6069,9 +6069,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 322,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 321,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
     },
     {
@@ -6113,7 +6113,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6157,7 +6157,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 87,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-21"
@@ -6194,7 +6194,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 114,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -6233,7 +6233,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 108,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -6277,9 +6277,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 43,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 42,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
     },
     {
@@ -6320,7 +6320,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 165,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
@@ -6358,9 +6358,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 311,
-      "growthSinceSnapshot": 3,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 314,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -6396,9 +6396,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 682,
-      "growthSinceSnapshot": 3,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 685,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -6439,7 +6439,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 122,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -6489,9 +6489,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 219,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 220,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -6553,9 +6553,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 244,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 243,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
     },
     {
@@ -6600,9 +6600,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 92,
-      "growthSinceSnapshot": 2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 94,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -6634,7 +6634,7 @@
           "promoPriceRub": 320
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 28,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6682,9 +6682,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 31,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 32,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -6722,9 +6722,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1119,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1120,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -6765,9 +6765,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1426,
-      "growthSinceSnapshot": 8,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1434,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -6809,7 +6809,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 107,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6886,7 +6886,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 33,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-21"
@@ -6928,7 +6928,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6960,7 +6960,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 20,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -6997,7 +6997,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7029,9 +7029,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 18,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 17,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
     },
     {
@@ -7062,9 +7062,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 23,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 22,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
     },
     {
@@ -7109,7 +7109,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 418,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -7143,7 +7143,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 437,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -7190,7 +7190,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 48,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-07"
@@ -7233,7 +7233,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 50,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-30"
@@ -7270,7 +7270,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7288,23 +7288,23 @@
       "focus": "QA / автоматизация тестирования; IT-карьера / собеседования",
       "reason": "Профильный русскоязычный канал: QA / автоматизация тестирования; IT-карьера / собеседования.",
       "summary": "Ещё не в IT? Давай ворвемся вместе, я помогу тебе в этом! Уже в IT? Расскажу тебе как повысить зп и пробить зарплатный потолок! Можно в IT? Конечно можно и нужно! Пока одни жалуются на жизнь, другие видят возможности и находят работу в IT сфере. 💫 Карьера в IT 💬 БАЗА ЗНАНИЙ все полезные ссылки 💭 Какие чаты есть по подписке Boosty?",
-      "subscribers": 239,
+      "subscribers": 238,
       "postsCount": 106,
       "lastPostAt": "2026-10-27T12:48:21.000Z",
       "lastPostTitle": "Техническое собеседование X5 media. Вопросы + лайвкодинг",
-      "minPriceRub": 3999,
+      "minPriceRub": 5000,
       "maxPriceRub": 77000,
       "minPromoPriceRub": null,
       "tierCount": 3,
       "tiers": [
         {
           "name": "Базовый минимум - обучение Manual QA",
-          "priceRub": 3999,
+          "priceRub": 5000,
           "promoPriceRub": null
         },
         {
           "name": "Роскошный максимум - Карьера в IT",
-          "priceRub": 4999,
+          "priceRub": 7000,
           "promoPriceRub": null
         },
         {
@@ -7313,9 +7313,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 235,
-      "growthSinceSnapshot": 4,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 239,
+      "growthSinceSnapshot": -1,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -7346,7 +7346,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 96,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -7408,7 +7408,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 53,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
@@ -7455,7 +7455,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 306,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7487,7 +7487,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7530,7 +7530,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7567,7 +7567,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 24,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7620,7 +7620,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7662,7 +7662,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7699,7 +7699,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 13,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -7731,7 +7731,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 19,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7773,9 +7773,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 669,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 668,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-30"
     },
     {
@@ -7825,7 +7825,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 29,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -7873,7 +7873,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 97,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -7926,9 +7926,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 837,
-      "growthSinceSnapshot": 3,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 840,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -7959,7 +7959,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8021,7 +8021,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 41,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8065,7 +8065,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8099,7 +8099,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 57,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -8117,7 +8117,7 @@
       "focus": "Mobile",
       "reason": "Профильный русскоязычный канал: Mobile.",
       "summary": "Android Broadcast - это русскоязычный проект, направленный на помощь в развитии Android разработчикам. Проект включает в себя: 👉 Telegram каналы,, 👉 Видео по разработки на видеоплатформах YouTube и VK Video Меня зовут Кирилл Розов. Я создатель и автор этого Android Broadcast. Занимаюсь Android разработкой с 2012 года. Работаю руководителем Мобильной Разработки в Альфа-Банк Беларусь. Живу в Гродно, Беларусь.",
-      "subscribers": 1794,
+      "subscribers": 1793,
       "postsCount": 109,
       "lastPostAt": "2026-11-27T10:49:27.000Z",
       "lastPostTitle": "Kent: мультиагентные графы из коробки — обзор и впечатления (ИИ Дневник S02E02)",
@@ -8152,9 +8152,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1797,
-      "growthSinceSnapshot": -3,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1794,
+      "growthSinceSnapshot": -1,
       "lastObservedGrowthDate": "2026-11-06"
     },
     {
@@ -8190,7 +8190,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8232,7 +8232,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8274,7 +8274,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8313,7 +8313,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 829,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-14"
@@ -8346,7 +8346,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8394,7 +8394,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 135,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -8442,7 +8442,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8499,7 +8499,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 55,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8542,7 +8542,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2630,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8585,7 +8585,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 21,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8633,7 +8633,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8670,7 +8670,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8707,9 +8707,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": null,
-      "growthSinceSnapshot": null,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
     },
     {
@@ -8750,7 +8750,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -8788,7 +8788,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8820,7 +8820,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 391,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -8858,7 +8858,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8901,7 +8901,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8941,7 +8941,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -8975,7 +8975,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 91,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-30"
@@ -8995,9 +8995,9 @@
       "reason": "Профильный русскоязычный канал: Linux / сети / администрирование; Mobile; 3D / Blender / CAD.",
       "summary": "BreezeCAD — свободный параметрический САПР для тех, кто печатает, фрезерует и мастерит. Лёгкий, без облака и аккаунтов, работает на Windows, Linux, macOS и Android. Программа бесплатная и останется такой: без подписок, PRO-версий и рекламы. Здесь можно поддержать разработку, а взамен заглянуть за кулисы: дневник разработки, макеты интерфейса до того, как они попадут в код, и голосования о том, что делать дальше.",
       "subscribers": 4,
-      "postsCount": 9,
-      "lastPostAt": "2026-12-02T18:35:00.000Z",
-      "lastPostTitle": "То понос, то золотуха",
+      "postsCount": 12,
+      "lastPostAt": "2026-12-04T19:13:32.000Z",
+      "lastPostTitle": "BreezeCAD на windows 7!",
       "minPriceRub": 100,
       "maxPriceRub": 1000,
       "minPromoPriceRub": null,
@@ -9019,9 +9019,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 0,
-      "growthSinceSnapshot": 4,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 4,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -9071,7 +9071,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9108,7 +9108,7 @@
           "promoPriceRub": 502
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 36,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9146,7 +9146,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 105,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -9188,7 +9188,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 10,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9232,7 +9232,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 597,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-07-31"
@@ -9265,7 +9265,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 939,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -9308,7 +9308,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9355,7 +9355,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -9394,7 +9394,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9442,7 +9442,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9505,7 +9505,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9554,7 +9554,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9587,7 +9587,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9620,7 +9620,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9652,7 +9652,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9704,7 +9704,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 171,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -9753,7 +9753,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 32,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9786,7 +9786,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 9,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -9828,9 +9828,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 16,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 17,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -9880,7 +9880,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2687,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -9922,9 +9922,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1316,
-      "growthSinceSnapshot": -2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1314,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
     },
     {
@@ -9965,7 +9965,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10018,7 +10018,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 46,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-30"
@@ -10051,7 +10051,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 39,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -10104,9 +10104,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 41,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 42,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -10152,7 +10152,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10194,7 +10194,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 87,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -10231,7 +10231,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10279,7 +10279,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 12,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10322,7 +10322,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -10365,7 +10365,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 33,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
@@ -10398,7 +10398,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10451,9 +10451,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 66,
-      "growthSinceSnapshot": 4,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 70,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -10468,10 +10468,10 @@
       "focus": "DevOps / Kubernetes / Docker; Linux / сети / администрирование",
       "reason": "Профильный русскоязычный канал: DevOps / Kubernetes / Docker; Linux / сети / администрирование.",
       "summary": "Виталий, SRE в финтехе, 15+ лет с Linux Разбираю Linux и DevOps без воды: терминал, реальные инциденты, что спрашивают на собесах Практические курсы по Linux и DevOps. Два курса для самостоятельного изучения: • Linux для начинающих - от установки системы до уверенной работы с сервером: терминал, права, процессы, SSH, сети, bash, мониторинг.",
-      "subscribers": 7,
+      "subscribers": 8,
       "postsCount": 40,
-      "lastPostAt": "2026-12-03T16:00:00.000Z",
-      "lastPostTitle": "Как загружается Linux: от кнопки до логина",
+      "lastPostAt": "2026-12-04T16:00:00.000Z",
+      "lastPostTitle": "Урок 9. Сети 2: маски, подсети и VLAN",
       "minPriceRub": 139,
       "maxPriceRub": 9990,
       "minPromoPriceRub": null,
@@ -10498,10 +10498,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 5,
-      "growthSinceSnapshot": 2,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 7,
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "eastwesser",
@@ -10538,7 +10538,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10582,7 +10582,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-25"
@@ -10626,7 +10626,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 19,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10658,7 +10658,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 84,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10697,7 +10697,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10740,7 +10740,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 9,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10779,7 +10779,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 371,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
@@ -10822,7 +10822,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10869,7 +10869,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -10906,7 +10906,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 18,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -10954,7 +10954,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 70,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11002,9 +11002,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 3079,
-      "growthSinceSnapshot": 18,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 3097,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -11046,7 +11046,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 10,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -11094,7 +11094,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 9,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-14"
@@ -11142,7 +11142,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 122,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -11190,7 +11190,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11238,7 +11238,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 70,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-02"
@@ -11292,7 +11292,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11330,7 +11330,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11372,7 +11372,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11405,7 +11405,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 25,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11438,7 +11438,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11485,9 +11485,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 175,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 176,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -11527,7 +11527,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 45,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11564,7 +11564,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 29,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-07"
@@ -11581,7 +11581,7 @@
       "focus": "Linux / сети / администрирование",
       "reason": "Профильный русскоязычный канал: Linux / сети / администрирование.",
       "summary": "Привет! Я стараюсь делать свои проекты полезными не только для себя, но и для каждого, кто сталкивается с определёнными задачами. Всё, что я создаю — это моё хобби и я стремлюсь делать свои работы доступными для всех, потому что уверен, что любые инструменты должны быть открыты каждому.",
-      "subscribers": 553,
+      "subscribers": 556,
       "postsCount": 42,
       "lastPostAt": "2026-11-18T08:53:20.000Z",
       "lastPostTitle": "roamd 1.3.0-r2",
@@ -11611,10 +11611,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 538,
-      "growthSinceSnapshot": 15,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 553,
+      "growthSinceSnapshot": 3,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "grsstudio",
@@ -11643,7 +11643,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 11,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -11691,7 +11691,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11739,7 +11739,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 270,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11787,7 +11787,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 21,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11841,7 +11841,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 13,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11884,7 +11884,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 41,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-30"
@@ -11917,7 +11917,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -11962,7 +11962,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12035,9 +12035,9 @@
           "promoPriceRub": 16915
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 3484,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 3483,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
     },
     {
@@ -12069,9 +12069,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 4,
-      "growthSinceSnapshot": 4,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 8,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -12112,7 +12112,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 82,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -12157,7 +12157,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 417,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -12205,7 +12205,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 22,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12237,7 +12237,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12257,9 +12257,9 @@
       "reason": "Профильный русскоязычный канал: Python; Java / Kotlin / Spring; DevOps / Kubernetes / Docker.",
       "summary": "Я backend techlead в бигтехе. Около 20 лет в IT. На этом канале собираю реальные вопросы с собеседований по всем специальностям в IT. Текстовый формат, очищенный от мусора, беканья и меканья. + правильные ответы на вопросы. Максимально экономит время и облегчает подготовку к собесу. Даю бесплатный доступ к каналу в обмен на запись вашего собеседования.",
       "subscribers": 7,
-      "postsCount": 146,
-      "lastPostAt": "2026-12-04T14:41:11.000Z",
-      "lastPostTitle": "Системный аналитик | 330к",
+      "postsCount": 151,
+      "lastPostAt": "2026-12-04T17:48:52.000Z",
+      "lastPostTitle": "Devops engineer | 200к",
       "minPriceRub": 1490,
       "maxPriceRub": 1490,
       "minPromoPriceRub": null,
@@ -12271,7 +12271,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -12304,7 +12304,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12406,7 +12406,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12451,7 +12451,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 727,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
@@ -12491,7 +12491,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 211,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12533,7 +12533,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 63,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12572,7 +12572,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12615,7 +12615,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 22,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12679,7 +12679,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 669,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -12712,7 +12712,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12745,9 +12745,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 395,
-      "growthSinceSnapshot": -2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 393,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-07"
     },
     {
@@ -12782,9 +12782,9 @@
           "promoPriceRub": 480
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 37,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 36,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
     },
     {
@@ -12830,7 +12830,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -12863,7 +12863,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
@@ -12913,9 +12913,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 7,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 8,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -12976,7 +12976,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 162,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-30"
@@ -13013,9 +13013,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 84,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 85,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -13050,7 +13050,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -13103,7 +13103,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 206,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -13141,7 +13141,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13183,7 +13183,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13221,7 +13221,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13253,7 +13253,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 142,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-04"
@@ -13302,9 +13302,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 153,
-      "growthSinceSnapshot": 2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 155,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -13359,7 +13359,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 109,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -13412,7 +13412,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 66,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13464,7 +13464,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 156,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -13532,7 +13532,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 370,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13589,7 +13589,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 175,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
@@ -13643,9 +13643,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 288,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 287,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -13680,9 +13680,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 1927,
-      "growthSinceSnapshot": 2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 1929,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -13719,9 +13719,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 32,
-      "growthSinceSnapshot": 7,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 39,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -13762,7 +13762,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 45,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -13810,7 +13810,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13850,7 +13850,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 18,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13897,7 +13897,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 115,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-02"
@@ -13930,7 +13930,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -13947,7 +13947,7 @@
       "focus": "Mobile",
       "reason": "Профильный русскоязычный канал: Mobile.",
       "summary": "Привет! Меня зовут Макс. Я занимаюсь разработкой видеоигр и, немного, инструментами для разработчиков. По этому, я сам как игродел хорошо понимаю, что важно для разработчиков игр. Основная моя работа, которую я предлагаю вам, это PluginYourGames-2.0 За подписку Вы получите все дополнения к PluginYG.",
-      "subscribers": 289,
+      "subscribers": 290,
       "postsCount": 8,
       "lastPostAt": "2026-02-06T10:52:16.000Z",
       "lastPostTitle": "Yandex Mobile ADS (РСЯ для Android/IOS)",
@@ -13972,10 +13972,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 288,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 289,
       "growthSinceSnapshot": 1,
-      "lastObservedGrowthDate": "2026-12-04"
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "jtprogru",
@@ -14025,7 +14025,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14073,7 +14073,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 572,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -14090,7 +14090,7 @@
       "focus": "C# / .NET",
       "reason": "Профильный русскоязычный канал: C# / .NET.",
       "summary": "Разработчики делающие бесплатные проекты существуют только благодаря людям, которые их поддерживают. Если вам нравится то, что я делаю, занести мне донат — это лучший способ сказать «спасибо».",
-      "subscribers": 16518,
+      "subscribers": 16520,
       "postsCount": 2,
       "lastPostAt": "2023-06-11T13:35:05.000Z",
       "lastPostTitle": "Обход региональной блокировки",
@@ -14115,10 +14115,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 16429,
-      "growthSinceSnapshot": 89,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 16518,
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "misha133",
@@ -14164,7 +14164,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14198,7 +14198,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 191,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14242,7 +14242,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14284,7 +14284,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 124,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
@@ -14332,7 +14332,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14369,7 +14369,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14403,7 +14403,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 214,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -14441,7 +14441,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 33,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14490,7 +14490,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 133,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -14527,9 +14527,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 118,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 117,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-25"
     },
     {
@@ -14575,7 +14575,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 12,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14619,7 +14619,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 108,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-29"
@@ -14661,7 +14661,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14693,7 +14693,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -14736,9 +14736,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 136,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 137,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -14784,9 +14784,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 418,
-      "growthSinceSnapshot": 4,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 422,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -14837,9 +14837,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 2484,
-      "growthSinceSnapshot": -2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 2482,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -14869,7 +14869,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 113,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -14912,9 +14912,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 26,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 25,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
     },
     {
@@ -14970,7 +14970,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 13,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15017,7 +15017,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 222,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15054,7 +15054,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 151,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -15091,7 +15091,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15140,7 +15140,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15202,7 +15202,7 @@
           "promoPriceRub": 20000
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 39,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15255,7 +15255,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15297,7 +15297,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 27,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15345,7 +15345,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15393,7 +15393,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 27,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -15427,7 +15427,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 11,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15475,7 +15475,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15508,7 +15508,7 @@
           "promoPriceRub": 425
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 41,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -15551,9 +15551,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 776,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 775,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
     },
     {
@@ -15600,7 +15600,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15642,7 +15642,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15684,7 +15684,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 14,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15736,7 +15736,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 312,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-07"
@@ -15754,7 +15754,7 @@
       "focus": "Java / Kotlin / Spring; QA / автоматизация тестирования",
       "reason": "Профильный русскоязычный канал: Java / Kotlin / Spring; QA / автоматизация тестирования.",
       "summary": "Привет! Меня зовут Прокс, я Java/Kotlin/NodeJS разработчик, и с давних пор в своё свободное время занимаюсь созданием интересных сборок с модификациями и плагинами, серверов и контента по всемирно известной игре Minecraft Главной особенностью моих сборок является повышенное внимание к мелочам, подход к уже знакомым вещам немного с другой стороны, долгий (порой на сотни часов) и вдумчивый геймплей.",
-      "subscribers": 2507,
+      "subscribers": 2509,
       "postsCount": 152,
       "lastPostAt": "2026-06-07T21:42:33.000Z",
       "lastPostTitle": "Мы сделали это! Factorio³: Nuclear 3.0",
@@ -15784,10 +15784,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 2509,
-      "growthSinceSnapshot": -2,
-      "lastObservedGrowthDate": "2026-11-20"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 2507,
+      "growthSinceSnapshot": 2,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "podlodka",
@@ -15817,7 +15817,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 21,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-07"
@@ -15864,7 +15864,7 @@
           "promoPriceRub": 799
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 9,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15908,7 +15908,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15946,7 +15946,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -15998,9 +15998,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 684,
-      "growthSinceSnapshot": 6,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 690,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -16051,7 +16051,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 169,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -16093,7 +16093,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 59,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
@@ -16152,7 +16152,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16207,7 +16207,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 85,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"
@@ -16241,7 +16241,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16285,7 +16285,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 139,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-09"
@@ -16327,7 +16327,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 45,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
@@ -16360,7 +16360,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 51,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16420,7 +16420,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 133,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16437,7 +16437,7 @@
       "focus": "Кибербезопасность / OSINT",
       "reason": "Профильный русскоязычный канал: Кибербезопасность / OSINT.",
       "summary": "Добро пожаловать в Лабораторию Russian OSINT! 📲«Лаборатория Russian OSINT» — уникальный исследовательский проект на базе Telegram, предназначенный для глубокого погружения в тематику OSINT, ИИ и кибербезопасности. В «Лаборатории» вы найдёте самые актуальные и проверенные материалы от автора канала.",
-      "subscribers": 440,
+      "subscribers": 441,
       "postsCount": 1,
       "lastPostAt": "2021-08-27T19:22:38.000Z",
       "lastPostTitle": "📲 Лаборатория Russian OSINT - ТЕПЕРЬ В",
@@ -16452,10 +16452,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 441,
-      "growthSinceSnapshot": -1,
-      "lastObservedGrowthDate": "2026-11-28"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 440,
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "rzv_de",
@@ -16505,9 +16505,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 242,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 243,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -16543,7 +16543,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 15,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16591,7 +16591,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16638,7 +16638,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16681,9 +16681,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 72,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 73,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -16719,7 +16719,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 23,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
@@ -16762,7 +16762,7 @@
           "promoPriceRub": 891
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16804,7 +16804,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-14"
@@ -16838,7 +16838,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16885,7 +16885,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -16927,7 +16927,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 173,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-08-07"
@@ -16971,9 +16971,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 189,
-      "growthSinceSnapshot": 2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 191,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -17013,7 +17013,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 96,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17060,7 +17060,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 47,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17112,7 +17112,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 20,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17129,7 +17129,7 @@
       "focus": "IoT / Arduino / embedded",
       "reason": "Профильный русскоязычный канал: IoT / Arduino / embedded.",
       "summary": "Приветствуем всех любителей умного дома и Zigbee в частности! Это сообщество создано для поддержки развития проекта SLS, приобретения новых устройств для добавления поддержки, обзора этих устройств и координации дальнейших путей развития. Для участников сообщества в первую очередь будем проводить презентацию новых устройств и возможностей SLS, а так же регулярно выкладывать обновления с новыми устройствами!",
-      "subscribers": 757,
+      "subscribers": 756,
       "postsCount": 73,
       "lastPostAt": "2026-12-01T20:24:39.000Z",
       "lastPostTitle": "Обновление 2026.12.01d2",
@@ -17169,9 +17169,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 755,
-      "growthSinceSnapshot": 2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 757,
+      "growthSinceSnapshot": -1,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -17221,7 +17221,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 226,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-06"
@@ -17258,7 +17258,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17290,9 +17290,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 375,
-      "growthSinceSnapshot": 3,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 378,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -17333,7 +17333,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 4,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17377,9 +17377,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 56,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 57,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -17420,7 +17420,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17462,7 +17462,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 60,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -17494,9 +17494,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 249,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 248,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
     },
     {
@@ -17527,7 +17527,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17569,7 +17569,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 16,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -17611,7 +17611,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 9,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-20"
@@ -17659,7 +17659,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 1,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17696,7 +17696,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 48,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17745,7 +17745,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17782,7 +17782,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17815,7 +17815,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 7,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17867,7 +17867,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 114,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -17914,7 +17914,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 18,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -17946,7 +17946,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 12,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-23"
@@ -17990,9 +17990,9 @@
           "promoPriceRub": 1425
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 2837,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 2836,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-28"
     },
     {
@@ -18023,7 +18023,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18067,9 +18067,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 0,
-      "growthSinceSnapshot": 2,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 2,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -18105,7 +18105,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18149,7 +18149,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18201,7 +18201,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 2,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18221,8 +18221,8 @@
       "focus": "System Design / архитектура; Mobile; IT-карьера / собеседования",
       "reason": "Профильный русскоязычный канал: System Design / архитектура; Mobile; IT-карьера / собеседования.",
       "summary": "Я - Вадим Чистяков, живу и работаю в Великобритании. Помогаю начинать и развивать карьеру в IT. Это сообщество создано для объединения русскоязычных айтишников по всему миру. Основная наша цель делиться знаниями и навыками, чтобы достичь карьерных вершин вместе! 🤵‍♂️ - Пишу статьи, выступаю с публичными докладами и веду канал про разработку, IT и саморазвитие, подписывайтесь!",
-      "subscribers": 518,
-      "postsCount": 150,
+      "subscribers": 519,
+      "postsCount": 151,
       "lastPostAt": "2026-12-02T11:38:00.000Z",
       "lastPostTitle": "Собеседование в 2ГИС. Финал",
       "minPriceRub": 256,
@@ -18256,10 +18256,10 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 509,
-      "growthSinceSnapshot": 9,
-      "lastObservedGrowthDate": "2026-12-04"
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 518,
+      "growthSinceSnapshot": 1,
+      "lastObservedGrowthDate": "2026-12-05"
     },
     {
       "slug": "vaevictis",
@@ -18303,7 +18303,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 8,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18355,9 +18355,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 116,
-      "growthSinceSnapshot": 1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 117,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-12-04"
     },
     {
@@ -18387,7 +18387,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18426,7 +18426,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18464,7 +18464,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 36,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18508,7 +18508,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 0,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18546,7 +18546,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-11-13"
@@ -18590,7 +18590,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 5,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18635,9 +18635,9 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
-      "historicalSubscribers": 27,
-      "growthSinceSnapshot": -1,
+      "checkedAt": "2026-12-05",
+      "historicalSubscribers": 26,
+      "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-16"
     },
     {
@@ -18674,7 +18674,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 3,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18722,7 +18722,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 242,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-25"
@@ -18760,7 +18760,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 6,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": null
@@ -18802,7 +18802,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 15,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-10-02"
@@ -18840,7 +18840,7 @@
           "promoPriceRub": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
       "historicalSubscribers": 12,
       "growthSinceSnapshot": 0,
       "lastObservedGrowthDate": "2026-09-18"

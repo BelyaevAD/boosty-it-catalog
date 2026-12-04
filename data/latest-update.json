@@ -1,22 +1,18 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04",
-  "metricsCheckedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
+  "metricsCheckedAt": "2026-12-05",
   "previousChannelCount": 439,
   "channelCount": 439,
-  "candidateCount": 7388,
-  "discoveredCount": 170,
+  "candidateCount": 7389,
+  "discoveredCount": 1,
   "checkedCandidateCount": 250,
-  "prefilteredCount": 56,
-  "pendingCount": 1064,
+  "prefilteredCount": 211,
+  "pendingCount": 819,
   "totalOutstandingFetchErrors": 0,
   "manualExclusionCount": 27,
-  "terminalNotFoundCount": 3,
-  "added": [
-    "axis3d"
-  ],
-  "removed": [
-    "ai_danila"
-  ],
+  "terminalNotFoundCount": 0,
+  "added": [],
+  "removed": [],
   "errors": []
 }

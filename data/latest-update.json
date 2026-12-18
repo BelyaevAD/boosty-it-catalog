@@ -1,26 +1,22 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12",
-  "metricsCheckedAt": "2026-12-12",
-  "previousChannelCount": 439,
-  "channelCount": 443,
-  "candidateCount": 7401,
-  "discoveredCount": 12,
+  "checkedAt": "2026-12-18",
+  "metricsCheckedAt": "2026-12-18",
+  "previousChannelCount": 443,
+  "channelCount": 446,
+  "candidateCount": 7738,
+  "discoveredCount": 337,
   "checkedCandidateCount": 250,
-  "prefilteredCount": 125,
-  "pendingCount": 731,
+  "prefilteredCount": 83,
+  "pendingCount": 1023,
   "totalOutstandingFetchErrors": 0,
   "manualExclusionCount": 27,
-  "terminalNotFoundCount": 7,
+  "terminalNotFoundCount": 0,
   "added": [
-    "codevision",
-    "ivandevops",
-    "phphacker",
-    "f3dp",
-    "firstmalepub"
+    "obidnii",
+    "kagedesu",
+    "keygenqt"
   ],
-  "removed": [
-    "itrostik"
-  ],
+  "removed": [],
   "errors": []
 }

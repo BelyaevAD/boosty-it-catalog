@@ -1,21 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18",
-  "metricsCheckedAt": "2026-12-18",
-  "previousChannelCount": 443,
-  "channelCount": 446,
-  "candidateCount": 7738,
-  "discoveredCount": 337,
+  "checkedAt": "2026-12-25",
+  "metricsCheckedAt": "2026-12-25",
+  "previousChannelCount": 446,
+  "channelCount": 448,
+  "candidateCount": 7747,
+  "discoveredCount": 9,
   "checkedCandidateCount": 250,
-  "prefilteredCount": 83,
-  "pendingCount": 1023,
+  "prefilteredCount": 120,
+  "pendingCount": 937,
   "totalOutstandingFetchErrors": 0,
   "manualExclusionCount": 27,
-  "terminalNotFoundCount": 0,
+  "terminalNotFoundCount": 6,
   "added": [
-    "obidnii",
-    "kagedesu",
-    "keygenqt"
+    "mafnot",
+    "andreytorlopov"
   ],
   "removed": [],
   "errors": []
